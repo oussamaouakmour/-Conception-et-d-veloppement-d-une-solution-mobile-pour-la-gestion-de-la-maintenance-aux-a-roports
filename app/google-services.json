@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "450492737966",
+    "project_id": "maintenanceairportapp",
+    "storage_bucket": "maintenanceairportapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:450492737966:android:bf471c66062d675c44c03f",
+        "android_client_info": {
+          "package_name": "com.airports.morocco.anomalies"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDuzM-Jvm01ysJbj9HwCrdMR_yn5bWnr6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
